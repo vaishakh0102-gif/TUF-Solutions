@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **68** | 0 | 68 | 0 | `2026-12-24` |
+| **69** | 0 | 69 | 0 | `2026-12-24` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (68)
+### DSA (69)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -39,52 +39,53 @@
 | 0021 | [167. Find the intersection point of Y LL](./DSA/Linked-List/find-the-intersection-point-of-y-ll) | [CPP](./DSA/Linked-List/find-the-intersection-point-of-y-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-18` |
 | 0022 | [998. Find the length of the Linked List](./DSA/Linked-List/find-the-length-of-the-linked-list) | [CPP](./DSA/Linked-List/find-the-length-of-the-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-05` |
 | 0023 | [234. Flatten Binary Tree to Linked List](./DSA/Linked-List/flatten-binary-tree-to-linked-list) | [CPP](./DSA/Linked-List/flatten-binary-tree-to-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-24` |
-| 0024 | [174. Fractional Knapsack](./DSA/Dynamic-Programming/fractional-knapsack) | [CPP](./DSA/Dynamic-Programming/fractional-knapsack/solution.cpp) | ⚪ Unspecified | `Dynamic-Programming` | `2026-11-11` |
-| 0025 | [23. Implement Min Stack](./DSA/Stack-Queue/implement-min-stack) | [CPP](./DSA/Stack-Queue/implement-min-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-14` |
-| 0026 | [147. Implement Queue using Arrays
+| 0024 | [206. Floor and Ceil in a BST](./DSA/Trees/floor-and-ceil-in-a-bst) | [CPP](./DSA/Trees/floor-and-ceil-in-a-bst/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-24` |
+| 0025 | [174. Fractional Knapsack](./DSA/Dynamic-Programming/fractional-knapsack) | [CPP](./DSA/Dynamic-Programming/fractional-knapsack/solution.cpp) | ⚪ Unspecified | `Dynamic-Programming` | `2026-11-11` |
+| 0026 | [23. Implement Min Stack](./DSA/Stack-Queue/implement-min-stack) | [CPP](./DSA/Stack-Queue/implement-min-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-14` |
+| 0027 | [147. Implement Queue using Arrays
 POTD](./DSA/Stack-Queue/implement-queue-using-arrays) | [CPP](./DSA/Stack-Queue/implement-queue-using-arrays/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-12` |
-| 0027 | [894. Implement queue using Linkedlist](./DSA/Linked-List/implement-queue-using-linkedlist) | [CPP](./DSA/Linked-List/implement-queue-using-linkedlist/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-12` |
-| 0028 | [68. Implement Queue using Stack](./DSA/Stack-Queue/implement-queue-using-stack) | [CPP](./DSA/Stack-Queue/implement-queue-using-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-12` |
-| 0029 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [CPP](./DSA/Stack-Queue/implement-stack-using-arrays/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-11` |
-| 0030 | [919. Implement stack using Linkedlist](./DSA/Linked-List/implement-stack-using-linkedlist) | [CPP](./DSA/Linked-List/implement-stack-using-linkedlist/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-12` |
-| 0031 | [155. Implement Stack using Queue](./DSA/Stack-Queue/implement-stack-using-queue) | [CPP](./DSA/Stack-Queue/implement-stack-using-queue/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-12` |
-| 0032 | [32. Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-20` |
-| 0033 | [927. Insert before given node in Doubly Linked List](./DSA/General/insert-before-given-node-in-dll) | [CPP](./DSA/General/insert-before-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
-| 0034 | [40. Insert Interval](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-08` |
-| 0035 | [980. Insert node before head in Doubly Linked List](./DSA/General/insert-node-before-head-in-dll) | [CPP](./DSA/General/insert-node-before-head-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-07` |
-| 0036 | [971. Insert node before (kth node) in Doubly Linked List](./DSA/General/insert-node-before-kth-node-in-dll) | [CPP](./DSA/General/insert-node-before-kth-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
-| 0037 | [985. Insert node before tail in Doubly Linked List](./DSA/General/insert-node-before-tail-in-dll) | [CPP](./DSA/General/insert-node-before-tail-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-07` |
-| 0038 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
-| 0039 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
-| 0040 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
-| 0041 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [CPP](./DSA/Linked-List/insertion-before-the-value-x-in-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
-| 0042 | [702. Largest Element](./DSA/General/largest-element) | [CPP](./DSA/General/largest-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-06` |
-| 0043 | [39. Largest rectangle in a histogram](./DSA/General/largest-rectangle-in-a-histogram) | [CPP](./DSA/General/largest-rectangle-in-a-histogram/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-16` |
-| 0044 | [769. Length of loop in LL](./DSA/Linked-List/length-of-loop-in-ll) | [CPP](./DSA/Linked-List/length-of-loop-in-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-16` |
-| 0045 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
-| 0046 | [30. Longest Palindromic Substring](./DSA/Strings/longest-palindromic-substring) | [CPP](./DSA/Strings/longest-palindromic-substring/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-11-22` |
-| 0047 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [CPP](./DSA/Greedy/n-meetings-in-one-room/solution.cpp) | ⚪ Unspecified | `Greedy` | `2026-11-07` |
-| 0048 | [102. Next Greater Element](./DSA/General/next-greater-element) | [CPP](./DSA/General/next-greater-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-14` |
-| 0049 | [194. Next Smaller Element](./DSA/General/next-smaller-element) | [CPP](./DSA/General/next-smaller-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-14` |
-| 0050 | [864. Number of Greater Elements to the Right](./DSA/General/number-of-greater-elements-to-the-right) | [CPP](./DSA/General/number-of-greater-elements-to-the-right/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-18` |
-| 0051 | [168. Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
-| 0052 | [266. Power Set Bit Manipulation](./DSA/Bit-Manipulation/power-set-bit-manipulation) | [CPP](./DSA/Bit-Manipulation/power-set-bit-manipulation/solution.cpp) | ⚪ Unspecified | `Bit-Manipulation` | `2026-11-02` |
-| 0053 | [42. Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
-| 0054 | [195. Print root to leaf path in BT](./DSA/General/print-root-to-leaf-path-in-bt) | [CPP](./DSA/General/print-root-to-leaf-path-in-bt/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-24` |
-| 0055 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-13` |
-| 0056 | [820. Removing given node in Doubly Linked List](./DSA/General/removing-given-node-in-dll) | [CPP](./DSA/General/removing-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
-| 0057 | [601. Reverse a Doubly Linked List](./DSA/Linked-List/reverse-a-doubly-linked-list) | [CPP](./DSA/Linked-List/reverse-a-doubly-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-09` |
-| 0058 | [1027. Reverse a Stack](./DSA/Stack-Queue/reverse-a-stack) | [CPP](./DSA/Stack-Queue/reverse-a-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-10-01` |
-| 0059 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [CPP](./DSA/Linked-List/rotate-a-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-18` |
-| 0060 | [1039. Search in Linked List](./DSA/Linked-List/search-in-linked-list) | [CPP](./DSA/Linked-List/search-in-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-05` |
-| 0061 | [225. Single Number - II](./DSA/Bit-Manipulation/single-number---ii) | [CPP](./DSA/Bit-Manipulation/single-number---ii/solution.cpp) | ⚪ Unspecified | `Bit-Manipulation` | `2026-11-03` |
-| 0062 | [778. Sort a Linked List of 0's 1's and 2's](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [CPP](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-13` |
-| 0063 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-20` |
-| 0064 | [217. Stock span problem](./DSA/General/stock-span-problem) | [CPP](./DSA/General/stock-span-problem/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-17` |
-| 0065 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [CPP](./DSA/General/swap-two-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-01` |
-| 0066 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [CPP](./DSA/General/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-15` |
-| 0067 | [1014. Traversal in Linked List](./DSA/Linked-List/traversal-in-linked-list) | [CPP](./DSA/Linked-List/traversal-in-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-09-30` |
-| 0068 | [204. Zig Zag or Spiral Traversal](./DSA/General/zig-zag-or-spiral-traversal) | [CPP](./DSA/General/zig-zag-or-spiral-traversal/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-22` |
+| 0028 | [894. Implement queue using Linkedlist](./DSA/Linked-List/implement-queue-using-linkedlist) | [CPP](./DSA/Linked-List/implement-queue-using-linkedlist/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-12` |
+| 0029 | [68. Implement Queue using Stack](./DSA/Stack-Queue/implement-queue-using-stack) | [CPP](./DSA/Stack-Queue/implement-queue-using-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-12` |
+| 0030 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [CPP](./DSA/Stack-Queue/implement-stack-using-arrays/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-11` |
+| 0031 | [919. Implement stack using Linkedlist](./DSA/Linked-List/implement-stack-using-linkedlist) | [CPP](./DSA/Linked-List/implement-stack-using-linkedlist/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-12` |
+| 0032 | [155. Implement Stack using Queue](./DSA/Stack-Queue/implement-stack-using-queue) | [CPP](./DSA/Stack-Queue/implement-stack-using-queue/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-11-12` |
+| 0033 | [32. Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-20` |
+| 0034 | [927. Insert before given node in Doubly Linked List](./DSA/General/insert-before-given-node-in-dll) | [CPP](./DSA/General/insert-before-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
+| 0035 | [40. Insert Interval](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-08` |
+| 0036 | [980. Insert node before head in Doubly Linked List](./DSA/General/insert-node-before-head-in-dll) | [CPP](./DSA/General/insert-node-before-head-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-07` |
+| 0037 | [971. Insert node before (kth node) in Doubly Linked List](./DSA/General/insert-node-before-kth-node-in-dll) | [CPP](./DSA/General/insert-node-before-kth-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
+| 0038 | [985. Insert node before tail in Doubly Linked List](./DSA/General/insert-node-before-tail-in-dll) | [CPP](./DSA/General/insert-node-before-tail-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-07` |
+| 0039 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
+| 0040 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
+| 0041 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
+| 0042 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [CPP](./DSA/Linked-List/insertion-before-the-value-x-in-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-06` |
+| 0043 | [702. Largest Element](./DSA/General/largest-element) | [CPP](./DSA/General/largest-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-06` |
+| 0044 | [39. Largest rectangle in a histogram](./DSA/General/largest-rectangle-in-a-histogram) | [CPP](./DSA/General/largest-rectangle-in-a-histogram/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-16` |
+| 0045 | [769. Length of loop in LL](./DSA/Linked-List/length-of-loop-in-ll) | [CPP](./DSA/Linked-List/length-of-loop-in-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-16` |
+| 0046 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
+| 0047 | [30. Longest Palindromic Substring](./DSA/Strings/longest-palindromic-substring) | [CPP](./DSA/Strings/longest-palindromic-substring/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-11-22` |
+| 0048 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [CPP](./DSA/Greedy/n-meetings-in-one-room/solution.cpp) | ⚪ Unspecified | `Greedy` | `2026-11-07` |
+| 0049 | [102. Next Greater Element](./DSA/General/next-greater-element) | [CPP](./DSA/General/next-greater-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-14` |
+| 0050 | [194. Next Smaller Element](./DSA/General/next-smaller-element) | [CPP](./DSA/General/next-smaller-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-14` |
+| 0051 | [864. Number of Greater Elements to the Right](./DSA/General/number-of-greater-elements-to-the-right) | [CPP](./DSA/General/number-of-greater-elements-to-the-right/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-18` |
+| 0052 | [168. Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
+| 0053 | [266. Power Set Bit Manipulation](./DSA/Bit-Manipulation/power-set-bit-manipulation) | [CPP](./DSA/Bit-Manipulation/power-set-bit-manipulation/solution.cpp) | ⚪ Unspecified | `Bit-Manipulation` | `2026-11-02` |
+| 0054 | [42. Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-11-19` |
+| 0055 | [195. Print root to leaf path in BT](./DSA/General/print-root-to-leaf-path-in-bt) | [CPP](./DSA/General/print-root-to-leaf-path-in-bt/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-24` |
+| 0056 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-13` |
+| 0057 | [820. Removing given node in Doubly Linked List](./DSA/General/removing-given-node-in-dll) | [CPP](./DSA/General/removing-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-08` |
+| 0058 | [601. Reverse a Doubly Linked List](./DSA/Linked-List/reverse-a-doubly-linked-list) | [CPP](./DSA/Linked-List/reverse-a-doubly-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-09` |
+| 0059 | [1027. Reverse a Stack](./DSA/Stack-Queue/reverse-a-stack) | [CPP](./DSA/Stack-Queue/reverse-a-stack/solution.cpp) | ⚪ Unspecified | `Stack-Queue` | `2026-10-01` |
+| 0060 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [CPP](./DSA/Linked-List/rotate-a-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-18` |
+| 0061 | [1039. Search in Linked List](./DSA/Linked-List/search-in-linked-list) | [CPP](./DSA/Linked-List/search-in-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-05` |
+| 0062 | [225. Single Number - II](./DSA/Bit-Manipulation/single-number---ii) | [CPP](./DSA/Bit-Manipulation/single-number---ii/solution.cpp) | ⚪ Unspecified | `Bit-Manipulation` | `2026-11-03` |
+| 0063 | [778. Sort a Linked List of 0's 1's and 2's](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [CPP](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-13` |
+| 0064 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-10-20` |
+| 0065 | [217. Stock span problem](./DSA/General/stock-span-problem) | [CPP](./DSA/General/stock-span-problem/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-17` |
+| 0066 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [CPP](./DSA/General/swap-two-numbers/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-01` |
+| 0067 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [CPP](./DSA/General/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-15` |
+| 0068 | [1014. Traversal in Linked List](./DSA/Linked-List/traversal-in-linked-list) | [CPP](./DSA/Linked-List/traversal-in-linked-list/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-09-30` |
+| 0069 | [204. Zig Zag or Spiral Traversal](./DSA/General/zig-zag-or-spiral-traversal) | [CPP](./DSA/General/zig-zag-or-spiral-traversal/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-22` |
 
 ---
 
